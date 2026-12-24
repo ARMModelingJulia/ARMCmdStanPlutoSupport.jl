@@ -1,0 +1,15 @@
+[deps]
+ARMCmdStanPlutoSupport = "16e724cc-a4dd-4bd8-9835-dfac6f2a7843"
+ARMModeling = "62108b4b-cccc-444c-9a2e-51eeb2b50409"
+CmdStan = "593b3428-ca2f-500c-ae53-031589ec8ddd"
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+
+[sources]
+ARMCmdStanPlutoSupport = {path = ".."}
+ARMModeling = {path = "../../ARMModeling"}
+
+[compat]
+ARMCmdStanPlutoSupport = "0.1"
+ARMModeling = "0.1"
+CmdStan = "7"
+Documenter = "1"

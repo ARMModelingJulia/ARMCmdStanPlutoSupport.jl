@@ -1,0 +1,26 @@
+name = "ARMCmdStanPlutoSupport"
+uuid = "16e724cc-a4dd-4bd8-9835-dfac6f2a7843"
+authors = ["Rob J Goedman <goedman@icloud.com>"]
+version = "0.1.0"
+
+[deps]
+ARMModeling = "62108b4b-cccc-444c-9a2e-51eeb2b50409"
+CmdStan = "593b3428-ca2f-500c-ae53-031589ec8ddd"
+Reexport = "189a3867-3050-52da-a836-e630ba90ab69"
+
+# Only until ARMModeling is registered
+[sources]
+ARMModeling = {path = "../ARMModeling"}
+
+[compat]
+ARMModeling = "0.1"
+CmdStan = "7"
+Reexport = "1.2.2"
+Test = "1"
+julia = "1.11"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
