@@ -1,12 +1,12 @@
 # ARMCmdStanPlutoSupport.jl
 
-[![CI](https://github.com/ARMJulia/ARMCmdStanPlutoSupport.jl/actions/workflows/CI.yml/badge.svg)](https://github.com/ARMJulia/ARMCmdStanPlutoSupport.jl/actions/workflows/CI.yml)
+[![CI](https://github.com/ARMModelingJulia/ARMCmdStanPlutoSupport.jl/actions/workflows/CI.yml/badge.svg)](https://github.com/ARMModelingJulia/ARMCmdStanPlutoSupport.jl/actions/workflows/CI.yml)
 
-The support package of the [ARMCmdStanPluto.jl](https://github.com/ARMJulia/ARMCmdStanPluto.jl) notebooks, which work through Gelman and Hill's *Data Analysis Using Regression and Multilevel/Hierarchical Models* with Stan, through [CmdStan.jl](https://github.com/StanJulia/CmdStan.jl) v7, and [Pluto](https://plutojl.org). It re-exports [ARMModeling.jl](https://github.com/ARMJulia/ARMModeling.jl), the shared base of the ARM notebook projects, and CmdStan.jl. It is a thin wrapper: one `using ARMCmdStanPlutoSupport` gives a notebook both.
+The support package of the [ARMCmdStanPluto.jl](https://github.com/ARMModelingJulia/ARMCmdStanPluto.jl) notebooks, which work through Gelman and Hill's *Data Analysis Using Regression and Multilevel/Hierarchical Models* with Stan, through [CmdStan.jl](https://github.com/StanJulia/CmdStan.jl) v7, and [Pluto](https://plutojl.org). It re-exports [ARMModeling.jl](https://github.com/ARMModelingJulia/ARMModeling.jl), the shared base of the ARM notebook projects, and CmdStan.jl. It is a thin wrapper: one `using ARMCmdStanPlutoSupport` gives a notebook both.
 
 ## Usage
 
-To work through the book, you don't install this package yourself: use the [ARMCmdStanPluto.jl](https://github.com/ARMJulia/ARMCmdStanPluto.jl) notebooks. Their project depends on this package, and each notebook loads it with one `using` line.
+To work through the book, you don't install this package yourself: use the [ARMCmdStanPluto.jl](https://github.com/ARMModelingJulia/ARMCmdStanPluto.jl) notebooks. Their project depends on this package, and each notebook loads it with one `using` line.
 
 ## Installation (for updates or maintenance)
 
@@ -32,4 +32,4 @@ The code in this package is released under the [MIT License](LICENSE.md). The da
 
 ## Questions and issues
 
-Please open an [issue](https://github.com/ARMJulia/ARMCmdStanPlutoSupport.jl/issues) for problems or questions. Pull requests are welcome.
+Please open an [issue](https://github.com/ARMModelingJulia/ARMCmdStanPlutoSupport.jl/issues) for problems or questions. Pull requests are welcome.

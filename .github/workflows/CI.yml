@@ -37,7 +37,7 @@ jobs:
       - uses: actions/checkout@v7
       # Until ARMModeling is registered: [sources] in Project.toml looks for it here
       - name: Get ARMModeling
-        run: git clone --depth 1 https://github.com/ARMJulia/ARMModeling.jl ../ARMModeling
+        run: git clone --depth 1 https://github.com/ARMModelingJulia/ARMModeling.jl ../ARMModeling
 
       # CmdStan, as in CmdStan.jl's CI: built from the release tarball once per OS and version, then cached.
       - name: Restore CmdStan
@@ -97,7 +97,7 @@ jobs:
       - uses: actions/checkout@v7
       # Until ARMModeling is registered: [sources] in Project.toml looks for it here
       - name: Get ARMModeling
-        run: git clone --depth 1 https://github.com/ARMJulia/ARMModeling.jl ../ARMModeling
+        run: git clone --depth 1 https://github.com/ARMModelingJulia/ARMModeling.jl ../ARMModeling
       - uses: julia-actions/setup-julia@v3
         with:
           version: '1'
