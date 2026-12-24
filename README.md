@@ -1,6 +1,10 @@
 # ARMCmdStanPlutoSupport.jl
 
+![Lifecycle](https://img.shields.io/badge/lifecycle-active-green.svg)
+[![Docs stable](https://img.shields.io/badge/docs-stable-blue.svg)](https://armmodelingjulia.github.io/ARMCmdStanPlutoSupport.jl/stable)
+[![Docs dev](https://img.shields.io/badge/docs-dev-blue.svg)](https://armmodelingjulia.github.io/ARMCmdStanPlutoSupport.jl/dev)
 [![CI](https://github.com/ARMModelingJulia/ARMCmdStanPlutoSupport.jl/actions/workflows/CI.yml/badge.svg)](https://github.com/ARMModelingJulia/ARMCmdStanPlutoSupport.jl/actions/workflows/CI.yml)
+[![Coverage](https://codecov.io/gh/ARMModelingJulia/ARMCmdStanPlutoSupport.jl/branch/main/graph/badge.svg)](https://codecov.io/gh/ARMModelingJulia/ARMCmdStanPlutoSupport.jl)
 
 The support package of the [ARMCmdStanPluto.jl](https://github.com/ARMModelingJulia/ARMCmdStanPluto.jl) notebooks, which work through Gelman and Hill's *Data Analysis Using Regression and Multilevel/Hierarchical Models* with Stan, through [CmdStan.jl](https://github.com/StanJulia/CmdStan.jl) v7, and [Pluto](https://plutojl.org). It re-exports [ARMModeling.jl](https://github.com/ARMModelingJulia/ARMModeling.jl), the shared base of the ARM notebook projects, and CmdStan.jl. It is a thin wrapper: one `using ARMCmdStanPlutoSupport` gives a notebook both.
 
@@ -22,9 +26,9 @@ Julia 1.11 or later. Sampling also needs a [CmdStan](https://mc-stan.org/docs/cm
 
 ## Documentation
 
-* [Contents](docs/src/contents.md): what the package gives a notebook;
-* [Example](docs/src/example.md): the first regression of chapter 3;
-* [Functions](docs/src/functions.md): `cmdstan_info` and the CmdStan extension's functions.
+* [Contents](https://armmodelingjulia.github.io/ARMCmdStanPlutoSupport.jl/dev/contents/): what the package gives a notebook;
+* [Example](https://armmodelingjulia.github.io/ARMCmdStanPlutoSupport.jl/dev/example/): the first regression of chapter 3;
+* [Functions](https://armmodelingjulia.github.io/ARMCmdStanPlutoSupport.jl/dev/functions/): `cmdstan_info` and the CmdStan extension's functions.
 
 ## License
 
