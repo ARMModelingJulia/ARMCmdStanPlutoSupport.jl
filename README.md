@@ -14,13 +14,14 @@ To work through the book, you don't install this package yourself: use the [ARMC
 
 ## Installation (for updates or maintenance)
 
-The package is not registered yet. It expects ARMModeling.jl in the folder next to it, as in `~/.julia/dev/ARMModeling` and `~/.julia/dev/ARMCmdStanPlutoSupport`:
+The package is in Julia's General registry:
 
 ```julia
 using Pkg
-Pkg.develop(path = expanduser("~/.julia/dev/ARMModeling"))
-Pkg.develop(path = expanduser("~/.julia/dev/ARMCmdStanPlutoSupport"))
+Pkg.add("ARMCmdStanPlutoSupport")
 ```
+
+To change the package, use `Pkg.develop("ARMCmdStanPlutoSupport")` instead, which puts a copy in `~/.julia/dev/ARMCmdStanPlutoSupport`.
 
 Julia 1.11 or later. Sampling also needs a [CmdStan](https://mc-stan.org/docs/cmdstan-guide/installation.html) installation (≥ 2.40), with the environment variable `CMDSTAN` set to its folder.
 
